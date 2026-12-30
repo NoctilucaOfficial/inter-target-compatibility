@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the working paper in the language version you consulted."
+title: "Inter-Target Compatibility"
+url: "https://github.com/NoctilucaOfficial/inter-target-compatibility"
+authors:
+  - family-names: "Noctiluca"
+version: "3.2"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Noctiluca"
+  title: "The Economics of Human Interdependence"
+  url: "https://github.com/NoctilucaOfficial/inter-target-compatibility"
+  year: 2026
+  month: 12
+  version: "3.2"
+  notes: "Working paper 3.2, 29 December 2026. Chinese title: 人类相互依存的经济学."
