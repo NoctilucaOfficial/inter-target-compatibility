@@ -1,53 +1,83 @@
 # Inter-Target Compatibility · 目标值相容性研究
 
-**Noctiluca**
+**Noctiluca**　·　[中文](#研究动机)　·　[English](#research-motivation)
 
-几个人的目标分别都能实现，能否找到一个让大家同时如愿的办法？如果有，为什么有人仍然无法如愿？
+[中文论文](paper/zh.md)　·　[English paper](paper/en.md)　·　[研究笔记](notes/README.md#中文)　·　[Research notes](notes/README.md#english)
 
-Can a single course of action meet everyone’s targets at once? When it can, what keeps some people from reaching theirs?
+## 研究动机
 
-## 人类相互依存的经济学 · The Economics of Human Interdependence
+本项目考察不同人的需要与目标在什么条件下可以兼顾，并研究在已有可行方案的情况下，为什么仍有一些需要得不到满足、一些目标未能实现。
 
-**[阅读中文全文](paper/zh.md)　·　[Read the English paper](paper/en.md)**
+我们首先考察人工智能对人类相互依存关系的影响。人工智能可能在扩大生产能力的同时，减少完成一项任务所需的人手。退出生产过程的人仍可能受到相关决策的影响，却更难左右这些决策。
 
-工作论文 3.2 版　·　Working paper 3.2　·　2026-12-29
+## 分析框架
 
-设想一家出版社用上了新的翻译工具。读者终于能读到盼了多年的书，译者也有了稳定的收入。可是，读者把新版的错误算到了老译者头上。出版社已经不需要译者帮忙了，还有什么理由花一个下午核实他的来信？
+我们先确定考察人群和期限，再为每项需要或目标设定明确的达成标准，用目标值表示。如果在给定的技术和制度条件下，存在一种能使全部目标值同时达成的可行事态进程，就称这些目标值**彼此相容**。
 
-本项目的第一篇工作论文从三个问题入手。谁能分享生产力提高的成果？当合作成为可选项，谁的意见还有分量？当相互需要的理由减少了，还有什么能让人们彼此顾及？
+若目标值不相容，分析的重点是找出妨碍它们同时达成的约束。若目标值相容，则要进一步考察每个人能为自己争取到什么，以及各方如何在可行方案中作出选择。
 
-## 从哪里读起
+## 当前研究
 
-| 你想了解的问题 | 建议阅读 |
-| --- | --- |
-| 译者的来信，到底该不该回？ | 从[第 1 节《最后一版》](paper/zh.md#1-最后一版)读起，再读第 18 节 |
-| 怎样判断几个人的愿望能否同时实现？ | 第 2–4 节，尤其是第 4 节的分配表 |
-| 收入有了保障，为什么意见仍可能被忽略？ | 第 5、10、13、17 节 |
-| 做内容更容易了，大家如何争夺注意力？ | 第 8、11 节 |
-| 当每个人都能玩到自己最喜欢的游戏，朋友还会一起玩吗？ | 第 14 节 |
+工作论文《人类相互依存的经济学》借鉴阿马蒂亚·森的权利分析，运用谈判模型和博弈模型，在技术变革前后追踪同一群人和同一组目标值。考察对象包括退出相关市场的人。
 
-文中的出版故事和模型数值均为假设。已有实证发现见文内引文和文末参考文献。文中提出的实验尚待开展。
+1. **分配（第 2–6 节）**　当生产所需的人手减少时，谁能分享增产的收益？谁可能更难获得生活必需品？
+2. **权力（第 7–12 节）**　当一方无须对方配合就能对其施加影响时，双方的权力关系如何变化？
+3. **相互顾及（第 13–18 节）**　当彼此需要所产生的激励减弱时，哪些原则和制度能使人们继续顾及他人的利益？
 
-[后续研究问题与检验思路](notes/README.md)单独列出，便于区分论文已有论证与有待验证的猜想。
+论文用一个假设的出版案例说明收入保障与决策影响力的区别。在模型设定的条件下，转移支付能使译者的收入重新达到最低标准，却不改变出版社主动说明新版译文来源的意愿。
 
-## English reading guide
+这项工作属于理论综合研究。数值示例采用假设数据，实证发现来自所引文献。论文未估算人工智能对社会总体福利的影响。
 
-The first working paper follows a reader, a translator and a publisher through a change in technology. More books reach readers. The publisher can now meet its deadline without the translator’s help. If readers blame the translator for a mistake in the new edition, what reason does the publisher have to answer a letter asking for a correction?
+## 后续研究
 
-Start with [The last edition](paper/en.md#1-the-last-edition) and §18. Sections 2–4 introduce target compatibility. Sections 5, 10, 13 and 17 separate income from influence. Sections 11 and 14 explore competition for attention and the choice to spend time together.
+[研究笔记](notes/README.md#中文)列出六项后续研究议题。
 
-The English and Chinese texts are two language versions of the same working paper. The examples use hypothetical numbers. The paper cites prior studies and proposes experiments that remain to be conducted. [Open questions](notes/README.md) are listed separately.
+- **理论研究**　区分技术约束与制度约束，衡量单方面行动的影响范围。
+- **实证研究**　考察自动化后生活必需品的可得性、行使权利的成本以及自愿合作中的协调问题。
+- **规范研究**　探讨受决策影响的人有何理由要求决策者听取其意见。
 
-## 版本记录 · Version history
+## 论文与引用
 
-**3.2 · 2026-12-29**　追踪读者与译者在合同结束后的处境，比较收入保障与提出异议的权利，并考察何时提出异议会影响结果。  
-This edition follows readers and translators beyond the last contract and examines how the timing of an objection affects its influence.
+Noctiluca（2026）。[《人类相互依存的经济学》](paper/zh.md)。工作论文 3.2 版，12 月 29 日。[引用信息](CITATION.cff)
 
-## 引用 · Citation
+作者在研究讨论、起草与翻译过程中使用了人工智能工具。
 
-Noctiluca（2026）。《人类相互依存的经济学》。工作论文 3.2 版，12 月 29 日。
+---
 
-Noctiluca (2026). *The Economics of Human Interdependence*. Working paper 3.2, 29 December.
+## Research motivation
 
-作者在研究讨论、起草与翻译过程中使用了人工智能工具。  
+This project studies when different people’s needs and goals can be met together and why some remain unmet even when a feasible solution exists.
+
+Our first study examines how artificial intelligence changes human interdependence. AI may expand productive capacity while reducing the number of people needed for a task. People who leave the production process may still bear the consequences of decisions they have less power to influence.
+
+## Analytical framework
+
+We identify the people affected and the time horizon. For each need or goal, we specify a target that defines what would count as meeting it. **Targets are compatible** if at least one course of events attainable under the given technology and institutions meets all of them.
+
+When targets are incompatible, we ask which constraints prevent joint attainment. When they are compatible, we ask what each person can secure and how the parties choose among feasible alternatives.
+
+## Current research
+
+The working paper *The Economics of Human Interdependence* draws on Amartya Sen’s entitlement analysis and uses models of bargaining and strategic choice. It tracks the same people and targets across a technological change, even when some people leave the market under study.
+
+1. **Distribution (§§2–6).** When production requires fewer people, who benefits from greater output and who risks losing access to necessities?
+2. **Power (§§7–12).** How does the balance of power change when one party can act in ways that affect another without securing the other’s cooperation?
+3. **Mutual consideration (§§13–18).** What principles and institutions can sustain consideration for others’ interests as the incentives arising from mutual dependence weaken?
+
+A hypothetical publishing case illustrates how income security and influence over decisions can diverge. Under the model’s assumptions, a transfer can restore a translator’s minimum income without changing the publisher’s incentive to state who prepared a new translation.
+
+The paper is a theoretical synthesis. The numerical examples are illustrative and the empirical findings come from cited studies. The paper does not estimate the overall welfare effect of AI.
+
+## Future research
+
+The [research notes](notes/README.md#english) outline six topics for further work.
+
+- **Theory** — Distinguish technological from institutional constraints and measure the reach of unilateral action.
+- **Empirical studies** — Examine access to necessities after automation, the costs of exercising rights and coordination in voluntary cooperation.
+- **Normative inquiry** — Identify the grounds on which people affected by a decision can claim a hearing.
+
+## Publications and citation
+
+Noctiluca (2026). [*The Economics of Human Interdependence*](paper/en.md). Working paper 3.2, 29 December. [Citation metadata](CITATION.cff)
+
 The author used AI tools in research discussions, drafting and translation.
