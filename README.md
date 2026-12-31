@@ -4,6 +4,18 @@
 
 [中文论文](paper/zh.md)　·　[English paper](paper/en.md)　·　[研究笔记](notes/README.md#中文)　·　[Research notes](notes/README.md#english)
 
+> **研究状态说明**
+>
+> 本项目是一项持续进行中的研究，目前公开的工作论文供学术讨论与批评。作者在研究讨论、论文起草及翻译过程中使用了人工智能工具。
+>
+> 当前版本尚未完成全面的人工核查，尤其是部分数学推导、数值示例、文献引用及中英文版本的一致性。后续版本将根据进一步的审查与研究结果进行修订。欢迎读者提出批评与指正。
+
+> **Research status**
+>
+> This project is an ongoing research effort. The current working paper is shared for scholarly discussion and criticism. The author has used AI tools in research discussions, drafting, and translation.
+>
+> A comprehensive human review of the current version has yet to be completed, particularly with respect to mathematical derivations, numerical examples, citations, and consistency between the English and Chinese versions. Subsequent versions will incorporate findings from further review and research. Critical comments and corrections are welcome.
+
 ## 研究动机
 
 本项目考察不同人的需要与目标在什么条件下可以兼顾，并研究在已有可行方案的情况下，为什么仍有一些需要得不到满足、一些目标未能实现。
@@ -39,8 +51,6 @@
 ## 论文与引用
 
 Noctiluca（2026）。[《人类相互依存的经济学》](paper/zh.md)。工作论文 3.2 版，12 月 29 日。[引用信息](CITATION.cff)
-
-作者在研究讨论、起草与翻译过程中使用了人工智能工具。
 
 ---
 
@@ -79,5 +89,3 @@ The [research notes](notes/README.md#english) outline six topics for further wor
 ## Publications and citation
 
 Noctiluca (2026). [*The Economics of Human Interdependence*](paper/en.md). Working paper 3.2, 29 December. [Citation metadata](CITATION.cff)
-
-The author used AI tools in research discussions, drafting and translation.
