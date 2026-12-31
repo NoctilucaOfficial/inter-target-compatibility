@@ -74,7 +74,7 @@ A **goal** is a condition an actor pursues. A publisher may seek exclusive contr
 
 **Preferences** rank alternatives for a decision. **Market demand** describes what buyers would purchase at given prices under their budgets and other constraints. **Entitlements** concern what bundles people can command through the channels open to them, including ownership, production, exchange and public provision [5]. A purchase reveals one use of those opportunities. Failure to purchase does not identify the missing opportunity or the need.
 
-Consider an indivisible service sold at price $p>0$ with no credit, gift or public alternative. One person urgently needs the service and has no purchasing power. A second has no use for it. Both demand zero units at every strictly positive price. Their entire demand schedules on this domain coincide, yet the consequences of going without the service can differ sharply. An economic model can explain the difference if we collect evidence about circumstances and resources even for people who never appear as customers.
+Consider an indivisible service sold at price $`p>0`$ with no credit, gift or public alternative. One person urgently needs the service and has no purchasing power. A second has no use for it. Both demand zero units at every strictly positive price. Their entire demand schedules on this domain coincide, yet the consequences of going without the service can differ sharply. An economic model can explain the difference if we collect evidence about circumstances and resources even for people who never appear as customers.
 
 #### Production, affordability and provision
 
@@ -86,13 +86,13 @@ A setting $\theta=(T,R)$ specifies productive possibilities $T$ and institutiona
 
 For a given setting, write $N=N_\theta$. In the deterministic baseline each decision maker chooses a plan from a finite nonempty set $A_i(\theta)$. A plan may prescribe actions contingent on later information. On a common space of histories $\mathcal H$, let $A(\theta)$ be the set of plan profiles, $f_\theta$ the rule assigning a history to each profile and $F_\theta$ the attainable histories.
 
-$$
+```math
 \begin{aligned}
 A(\theta)&=\prod_{i\in N}A_i(\theta),\\
 f_\theta&:A(\theta)\to\mathcal H,\\
 F_\theta&=\{f_\theta(a):a\in A(\theta)\}.
 \end{aligned}
-$$
+```
 
 A **history** records the actions, timing and consequences needed to evaluate the claims at issue. Two histories may end with the same manuscript and payment but differ in consent, attribution or opportunities to learn. The model must specify what happens for every profile of plans, including those that lead to a failed transaction or conflicting claims. If two customers request the last appointment, the allocation rule belongs in $f_\theta$.
 
@@ -100,13 +100,13 @@ Institutions enter the model in several ways. A physical lock can remove a plan 
 
 For a finite collection of settings $\Theta$ being compared, let
 
-$$
+```math
 \mathcal U=I\cup\bigcup_{\theta\in\Theta} N_\theta.
-$$
+```
 
 A criterion may concern any $i\in\mathcal U$. This convention lets us keep the same list of criteria across settings even if the people or organizations making decisions change. Each retained criterion must still have a specified meaning after exit. Only current decision makers choose plans and have decision payoffs in the game. This permits us to follow the translator’s interest in attribution after bargaining ends. We reserve claims about human needs and counts of people experiencing deprivation or exposure for members of $I$.
 
-Let $G_{ik}\subseteq\mathcal H$ collect the histories satisfying criterion $k$ for $i$. We can represent the criterion by a score $g_{ik}:\mathcal H\to\mathbb R$ and a threshold $t_{ik}$, so that $G_{ik}=\{h:g_{ik}(h)\geq t_{ik}\}$. An indicator suffices for a yes-or-no test. The interpretation depends on whether the threshold expresses an aspiration, an empirically supported minimum or an institutional judgment. Where a standard is disputed, we examine the sensitivity of the conclusions to its choice.
+Let $G_{ik}\subseteq\mathcal H$ collect the histories satisfying criterion $k$ for $i$. We can represent the criterion by a score $g_{ik}:\mathcal H\to\mathbb R$ and a threshold $t_{ik}$, so that $`G_{ik}=\{h:g_{ik}(h)\geq t_{ik}\}`$. An indicator suffices for a yes-or-no test. The interpretation depends on whether the threshold expresses an aspiration, an empirically supported minimum or an institutional judgment. Where a standard is disputed, we examine the sensitivity of the conclusions to its choice.
 
 A **decision payoff** $u_i(h)$ represents how a decision maker ranks histories in the situation under study. A person may accept a lower score on one goal to advance another. Inferring that goal’s importance from a single choice requires assumptions about the alternatives, information and competing ends. Where a model identifies $g_{ik}$ with $u_i$, we state that restriction explicitly.
 
@@ -128,11 +128,11 @@ When each criterion is attainable on its own, a failed compatibility test locate
 
 Allow continuous allocations. Suppose that $n$ claimants each require at least $r_i\geq 0$ units of one rival, divisible input. Total supply is $B\geq 0$. All units are interchangeable, unused units may be discarded, every allocation within supply is attainable and the only goals concern these minima. Then
 
-$$
+```math
 F_\theta\cap G_K\ne\varnothing
 \quad\Longleftrightarrow\quad
 \sum_{i=1}^{n} r_i\leq B.
-$$
+```
 
 **Proof.** Every satisfactory allocation uses at least the sum of the minima. Conversely, if that sum is available, assigning each claimant exactly the minimum realizes all the goals.
 
@@ -148,9 +148,9 @@ The distinction also matters for exchange. A price can allocate a seat to one tr
 
 Consider material criteria first. Let $\pi(h)$ record the allocation to all affected people in history $h$. Let $X_T$ contain the allocations physically possible over the horizon, allowing for the real resources needed to implement them. Let $Q$ be the set of allocations meeting the stated material standards. Let $F_{T,R}$ denote attainable histories under the actual arrangements. For a specified equilibrium concept, write $E_{T,R}$ for the histories supported in equilibrium. Then
 
-$$
+```math
 \pi(E_{T,R})\subseteq\pi(F_{T,R})\subseteq X_T.
-$$
+```
 
 Here $\pi$ applied to a set denotes all allocations arising from its histories. Projecting a history onto its material allocation discards information that matters to the translator. Two editions can produce identical incomes while differing over attribution. Claims about attribution, consent or control must be assessed on histories.
 
@@ -169,11 +169,11 @@ Consider a resource owner who is free to give away output. An allocation meeting
 
 Two archives could jointly digitize a collection of letters. Both want public access. Each would prefer the other to pay for preservation, and some donors object to publication of private correspondence. A feasibility study, an analysis of incentives and an ethical review can reach different conclusions about the same proposal.
 
-**Equilibrium support.** For the baseline, use pure Nash equilibrium [7]. Write $a_{-i}$ for all plans other than $i$’s. A profile $a^*$ is an equilibrium if, for every decision maker $i$ and every alternative $b_i\in A_i(\theta)$,
+**Equilibrium support.** For the baseline, use pure Nash equilibrium [7]. Write $a_{-i}$ for all plans other than $i$’s. A profile $`a^*`$ is an equilibrium if, for every decision maker $i$ and every alternative $b_i\in A_i(\theta)$,
 
-$$
+```math
 u_i(f_\theta(a^*))\geq u_i(f_\theta(b_i,a^*_{-i})).
-$$
+```
 
 Let $E_\theta\subseteq F_\theta$ collect the histories induced by these profiles. **Equilibrium support** means that $E_\theta\cap G_K\ne\varnothing$. If several equilibria exist, a forecast needs a theory or evidence about selection. If no pure equilibrium exists, the support test fails under this solution concept. Appendix A explains what changes when randomization is allowed.
 
@@ -183,9 +183,9 @@ Even complete agreement on the ranking of two histories need not align incentive
 
 Let $P_v\subseteq\mathcal H$ be the histories permitted by a specified ethical view $v$. A claim that the goals can be sustained in a permissible equilibrium requires a common witness,
 
-$$
+```math
 E_\theta\cap G_K\cap P_v\ne\varnothing.
-$$
+```
 
 The archives might publish the letters without consent in equilibrium. A consensual plan may depend on funding that each archive would withdraw. Finding one history for each test would leave the combined claim unproved. To require permission even off the equilibrium path, the analyst must also specify which other histories must be permissible. For example, a coalition charged with guaranteeing both access and consent would need to ensure $G_K\cap P_v$.
 
@@ -212,15 +212,15 @@ All three cases pass the compatibility test. What changes is who can secure a sh
 
 For one minimum per person, write $Q_i$ for the bundles that meet it and $Q=\prod_{i\in I}Q_i$. Define the share of the reference population falling short at allocation $x$ by
 
-$$
+```math
 \phi(x)=\frac{1}{|I|}\sum_{i\in I}\mathbf{1}\{x_i\notin Q_i\}.
-$$
+```
 
-For nonempty sets of allocations $Z$, let $\phi_*(Z)=\min_{x\in Z}\phi(x)$. The minimum exists because $\phi$ takes only finitely many values. Whenever the chosen equilibrium set is nonempty,
+For nonempty sets of allocations $Z$, let $`\phi_*(Z)=\min_{x\in Z}\phi(x)`$. The minimum exists because $\phi$ takes only finitely many values. Whenever the chosen equilibrium set is nonempty,
 
-$$
+```math
 \phi_*(X_T)\leq \phi_*\big(\pi(F_{T,R})\big)\leq \phi_*\big(\pi(E_{T,R})\big).
-$$
+```
 
 **Proof.** Minimizing a fixed function over a smaller nonempty set cannot lower the minimum. The result follows from the inclusions in Section 3.
 
@@ -242,23 +242,23 @@ The best result available when the other party withdraws can serve as a disagree
 
 #### A conditional prediction for payment
 
-For $L>0$, use a weighted extension of the Nash bargaining solution [11] [31]. The translator receives a fraction $\beta\in(0,1)$ of the surplus above disagreement. Appendix B gives the derivation. Holding the bargaining weight fixed across two agreements with positive surplus gives
+For $`L>0`$, use a weighted extension of the Nash bargaining solution [11] [31]. The translator receives a fraction $\beta\in(0,1)$ of the surplus above disagreement. Appendix B gives the derivation. Holding the bargaining weight fixed across two agreements with positive surplus gives
 
-$$
+```math
 \begin{aligned}
 w &= d_W+\beta(V-d_W-d_F),\\
 \Delta w &= \beta(\Delta V-\Delta d_F)+(1-\beta)\Delta d_W.
 \end{aligned}
-$$
+```
 
 To follow the translator across the loss of the contract, write $m=d_F$ for the net value of the publisher’s best alternative, including the costs of verification, licensing, corrections and delay. Let $y_W$ denote the translator’s income from the relevant alternatives, including the fallback if no agreement occurs. Assume that the parties contract whenever doing so generates positive surplus and take their fallbacks otherwise. At zero surplus an agreement giving both their fallbacks is equally consistent with individual rationality.
 
-$$
+```math
 \begin{aligned}
 y_W(m)&=d_W+\beta\max\{V-d_W-m,0\},\\
 y_W(m)+y_F(m)&=\max\{V,d_W+m\}.
 \end{aligned}
-$$
+```
 
 Here $y_F$ is the publisher’s net receipt. The sum records what the two parties receive in money. The reader’s gain from an edition becoming available requires a separate measure, which we introduce below.
 
@@ -266,19 +266,19 @@ Here $y_F$ is the publisher’s net receipt. The sum records what the two partie
 
 When does the agreed payment fall below the minimum? At what point would even a different division of the proceeds fail to meet it on terms acceptable to both parties? And when does the agreement itself cease to have value? The answers can be far apart.
 
-**Proposition 1 (income, acceptable division and exit).** Fix $V$, $d_W$ and $\beta$. Let $t>d_W$ be a proposed income minimum for the translator. The three boundaries for the value of the publisher’s alternative satisfy
+**Proposition 1 (income, acceptable division and exit).** Fix $V$, $d_W$ and $\beta$. Let $`t>d_W`$ be a proposed income minimum for the translator. The three boundaries for the value of the publisher’s alternative satisfy
 
-$$
+```math
 \begin{aligned}
 m_1 &= V-d_W-\frac{t-d_W}{\beta},\\
 m_2 &= V-t,\\
 m_3 &= V-d_W.
 \end{aligned}
 \qquad m_1<m_2<m_3.
-$$
+```
 
-1. For $m>m_1$, the translator’s income falls below $t$ under the stipulated bargaining rule.
-2. For $m>m_2$, no division paying the translator at least $t$ leaves the publisher as well off as its alternative.
+1. For $`m>m_1`$, the translator’s income falls below $t$ under the stipulated bargaining rule.
+2. For $`m>m_2`$, no division paying the translator at least $t$ leaves the publisher as well off as its alternative.
 3. At $m=m_3$ the surplus from agreement vanishes. Above it, no contract can give both parties at least their disagreement payoffs.
 
 **Proof.** Setting $y_W=t$ on the positive-surplus branch gives $m_1$. A division meeting the target leaves at most $V-t$ for the publisher, giving $m_2$. Setting the surplus to zero gives $m_3$. The successive gaps are $(t-d_W)(1/\beta-1)$ and $t-d_W$, both positive.
@@ -299,15 +299,15 @@ Take $V=130$, $d_W=20$, $\beta=1/2$ and $t=45$. The boundaries are 60, 85 and 11
 
 A tool that helps translators find other buyers can change the result. Start at $V=100$, with both fallbacks equal to 20 and equal weights. The translator receives 50. Raising joint value to 130 and the publisher’s alternative to 70 reduces payment to 40. At those same values of $V$ and $m$, raising the translator’s fallback from 20 to 50 lifts payment to 55.
 
-Industry-wide adoption could also put pressure on both book prices and the fees available elsewhere. To see why the survival of a contract can then be misleading, compare two sets of bargaining conditions. Hold $t$ and $\beta$ fixed, with $t>d_W$ in each case. Subtracting the original boundaries in Proposition 1 from the new ones gives
+Industry-wide adoption could also put pressure on both book prices and the fees available elsewhere. To see why the survival of a contract can then be misleading, compare two sets of bargaining conditions. Hold $t$ and $\beta$ fixed, with $`t>d_W`$ in each case. Subtracting the original boundaries in Proposition 1 from the new ones gives
 
-$$
+```math
 \begin{aligned}
 \Delta m_1 &= \Delta V+\frac{1-\beta}{\beta}\Delta d_W,\\
 \Delta m_2 &= \Delta V,\\
 \Delta m_3 &= \Delta V-\Delta d_W.
 \end{aligned}
-$$
+```
 
 If both $V$ and $d_W$ fall, the first two boundaries fall. The exit boundary rises if the loss in the translator’s fallback exceeds the loss in joint value. It falls if the reverse holds. The reason is that losing an alternative reduces what the translator must receive to accept the contract.
 
@@ -316,7 +316,7 @@ If both $V$ and $d_W$ fall, the first two boundaries fall. The exit boundary ris
 | Original | 130 | 20 | 60 | 85 | 110 | No contract, translator receives 20 |
 | Lower joint value and weaker worker alternative | 125 | 10 | 45 | 80 | 115 | Contract, translator receives 12.5 |
 
-In the second row, agreement creates a surplus of $125-10-110=5$. The translator receives $10+5/2=12.5$. **A weaker alternative can keep the contract alive on terms that leave the worker poorer.** The rows compare two environments at the same publisher fallback. If adoption changes $V$, $d_W$ and $m$ together, the boundaries themselves move. Each crossing occurs where the current fallback meets the corresponding boundary. The path of adoption determines which boundaries are crossed and how often.
+In the second row, agreement creates a surplus of $125-10-110=5$. The translator receives $10+5/2=12.5$. **A weaker alternative can keep the contract alive on terms that leave the worker poorer.** The rows compare two environments at the same publisher fallback. If adoption changes $V$, $d_W$ and $m$ together, the boundaries themselves may move. If the difference between the publisher’s fallback and a given boundary varies continuously, the two must be equal at each crossing. If the difference jumps, it can change sign without passing through zero. The path of adoption determines which boundaries are crossed and how often.
 
 #### Which books can the reader obtain?
 
@@ -344,9 +344,9 @@ Task displacement, job loss, a declining labor share and loss of access to neces
 
 Following Sen’s distinction between aggregate availability and individual command over goods [5], consider a simplified household budget. Let $p$ be a vector of prices, $y_i$ labor income, $k_i$ net capital income and $b_i$ net transfers during the same period. Let $Z_i$ contain the bundles accessible given location, eligibility and service capacity. Abstracting from borrowing and use of existing wealth, write
 
-$$
+```math
 B_i=\{x\in Z_i:p\cdot x\leq y_i+k_i+b_i\}.
-$$
+```
 
 For person or household $i$, let $Q_i$ be the set of bundles that satisfy a proposed standard. The test $B_i\cap Q_i\ne\varnothing$ asks whether that standard is within reach. When the unit changes from workers to households, specify the resource-sharing rule and examine who can actually use the goods. A sufficient household total can conceal unequal access within it.
 
@@ -374,11 +374,11 @@ In publishing, pair this study with a fixed panel of readers recruited independe
 
 Let $Z$ indicate assignment to early access. Set $U_{it}=1$ if the bundle actually obtained by person $i$ at follow-up $t$ lies outside $Q_i$, and 0 otherwise. Include all acceptable substitutes in $Q_i$ before examining the results. For the original cohort $I_0$, estimate the intention-to-treat contrast
 
-$$
+```math
 \tau_t=
 \mathbb E[U_{it}\mid Z=1,\,i\in I_0]
 -\mathbb E[U_{it}\mid Z=0,\,i\in I_0].
-$$
+```
 
 Estimate analogous contrasts for the ability to obtain the bundle, real disposable resources and control over decisions affecting prior work. With valid random assignment and follow-up, a positive effect of early assignment on output alongside a positive $\tau_t$ would establish a divergence in the study population. Distinguishing restricted access from a decision to forgo an available minimum helps explain that divergence.
 
@@ -402,19 +402,19 @@ The same tool can help people work alone and improve what they achieve together.
 
 A study of collaboration should therefore record the minimum team required for a fixed standard, the team actually chosen, the number of projects undertaken and the value participants attach to working together. Even a fall in collaborators per project can accompany more collaboration overall if the number of projects grows. Beliefs about who is indispensable can also diverge from the alternatives actually available [4].
 
-Consider a two-player setting with $N=\{i,j\}$ and fix one goal of $i$. Write $g_i(a_i,a_j)$ for the score of the resulting history, suppressing the goal index and $\theta$. Larger scores represent greater attainment of this goal. Let $w_j\in A_j$ denote a specified plan under which $j$ declines to participate. For example, a publisher might decline a manuscript and leave the rights with the translator.
+Consider a two-player setting with $`N=\{i,j\}`$ and fix one goal of $i$. Write $g_i(a_i,a_j)$ for the score of the resulting history, suppressing the goal index and $\theta$. Larger scores represent greater attainment of this goal. Let $w_j\in A_j$ denote a specified plan under which $j$ declines to participate. For example, a publisher might decline a manuscript and leave the rights with the translator.
 
 #### Three comparisons and a threshold
 
 **Definition 2 (attainment under alternative conditions).** With all choices restricted to the menus in the stated setting, define
 
-$$
+```math
 \begin{aligned}
 C_i &= \max_{a_i,a_j} g_i(a_i,a_j),\\
 R_i &= \max_{a_i} g_i(a_i,w_j),\\
 S_i &= \max_{a_i}\min_{a_j}g_i(a_i,a_j).
 \end{aligned}
-$$
+```
 
 The **ceiling** $C_i$ allows favorable choices by both parties. The **withdrawal value** $R_i$ allows $i$ to choose a best plan knowing that $j$ withdraws. The **guarantee** $S_i$ is the highest floor that a single plan of $i$ can secure across all of $j$’s choices. It is a pure-strategy maximin score. The inner minimum ranges over feasible conduct regardless of motive or probability.
 
@@ -426,9 +426,9 @@ These comparisons are closely related to coalitional power [8]. For a target $t$
 
 | Target | Interpretation |
 | --- | --- |
-| $t>C_i$ | Even favorable choices by both parties fall short. |
-| $R_i<t\leq C_i$ | The target is feasible and becomes infeasible under the specified withdrawal. |
-| $S_i<t\leq R_i$ | The target is attainable on withdrawal. Every fixed plan of $i$ falls short against at least one choice of $j$. |
+| $`t>C_i`$ | Even favorable choices by both parties fall short. |
+| $`R_i<t\leq C_i`$ | The target is feasible and becomes infeasible under the specified withdrawal. |
+| $`S_i<t\leq R_i`$ | The target is attainable on withdrawal. Every fixed plan of $i$ falls short against at least one choice of $j$. |
 | $t\leq S_i$ | One plan of $i$ attains the target against every choice of $j$. |
 
 Dependence is directional. The second row of the table says that $i$ depends on a departure from $w_j$ for this target. The reverse claim requires the goal and alternatives of $j$. If several plans count as nonparticipation, write $W_j$ for their set. To establish that participation is necessary, replace $R_i$ in the second row by $\max_{(a_i,a_j)\in A_i\times W_j}g_i(a_i,a_j)$. This gives nonparticipation its most favorable interpretation. A test against a single arbitrarily unfavorable refusal can overstate necessity.
@@ -441,14 +441,14 @@ Suppose each person chooses one of two meeting places. The score is 1 if they ch
 
 To separate this case from the ability to block every reply, define
 
-$$
+```math
 M_i=\min_{a_j}\max_{a_i}g_i(a_i,a_j),\qquad
 S_i\leq M_i\leq R_i\leq C_i.
-$$
+```
 
 For any fixed choice of $j$, every plan’s worst score is bounded above by the best reply to that choice. Maximizing the worst scores and then taking the least favorable choice of $j$ yields $S_i\leq M_i$. The option $w_j$ gives $M_i\leq R_i$.
 
-If $S_i<t\leq M_i$, each fixed choice of $j$ admits a successful reply, although no single plan of $i$ works against all choices. If $M_i<t\leq R_i$, there exists a choice of $j$ against which every reply fails. The difference lies in the order of the quantifiers (Appendix A). Only the latter of these two cases identifies a single blocking action. Neither establishes an intention to cause harm. In the meeting example $M_i=1$, so the target of meeting belongs to the first case. Interpreting $M_i$ as a guarantee after observation requires that $j$ commit first, that $i$ observe the commitment in time, and that timing leave the menus and scores unchanged.
+If $`S_i<t\leq M_i`$, each fixed choice of $j$ admits a successful reply, although no single plan of $i$ works against all choices. If $`M_i<t\leq R_i`$, there exists a choice of $j$ against which every reply fails. The difference lies in the order of the quantifiers (Appendix A). Only the latter of these two cases identifies a single blocking action. Neither establishes an intention to cause harm. In the meeting example $M_i=1$, so the target of meeting belongs to the first case. Interpreting $M_i$ as a guarantee after observation requires that $j$ commit first, that $i$ observe the commitment in time, and that timing leave the menus and scores unchanged.
 
 #### What score differences measure
 
@@ -472,13 +472,13 @@ The publisher’s ability to proceed without a translator says little about what
 
 #### A controlled comparison
 
-Fix the other actors’ plans $a_{-j}$ and a baseline action $w_j$. Let $c_j(a_j)$ be the cost of plan $a_j$. At budget $b$, the affordable menu is $B_j(b)=\{a_j\in A_j:c_j(a_j)\leq b\}$. Assume $w_j\in B_j(b)$. For a score valued by person $i$, the largest possible reduction relative to baseline is
+Fix the other actors’ plans $a_{-j}$ and a baseline action $w_j$. Let $c_j(a_j)$ be the cost of plan $a_j$. At budget $b$, the affordable menu is $`B_j(b)=\{a_j\in A_j:c_j(a_j)\leq b\}`$. Assume $w_j\in B_j(b)$. For a score valued by person $i$, the largest possible reduction relative to baseline is
 
-$$
+```math
 L^-_{j\to i}(a_{-j},b)=
 \max_{a_j\in B_j(b)}
 \left[g_i(a_{-j},w_j)-g_i(a_{-j},a_j)\right].
-$$
+```
 
 Here $a_{-j}$ collects the plans held fixed and the last argument of $g_i$ denotes $j$’s plan. Reversing the subtraction gives the largest possible improvement. Both measures are nonnegative because the baseline is affordable. A field comparison requires evidence that the proposed change in $j$’s action is possible while the other plans remain fixed.
 
@@ -486,12 +486,12 @@ Here $a_{-j}$ collects the plans held fixed and the last argument of $g_i$ denot
 
 For a single action $a_j$ at a fixed profile of other plans, let $h(a_j)=f_\theta(a_{-j},a_j)$. Specify a criterion $G_i$ for each person $i\in I$. Relative to the same baseline $w_j$ for all those people, the **adverse reach** of $j$ is the largest number who could be moved from attainment to failure by one affordable action,
 
-$$
+```math
 \mathcal R^-_j(b)=
 \max_{a_j\in B_j(b)}
 \sum_{i\in I}
 \mathbf 1\{h(w_j)\in G_i,\ h(a_j)\notin G_i\}.
-$$
+```
 
 Suppose each of a thousand people has one accurate record and an editor can introduce an error into any one record within a day’s budget. A bulk update could introduce the same error into all thousand at once. In this case the maximum loss to each individual could remain unchanged while the reach of one decision rises a thousandfold. The maximum goes outside the sum because one choice must produce all the counted effects.
 
@@ -505,10 +505,10 @@ A record system may already allow one administrator to change every entry. Suppo
 
 For two settings $\theta_0,\theta_1$, fix a nonempty set of actors $J\subseteq N_{\theta_0}\cap N_{\theta_1}$. Use the same affected population, criteria, horizon and budget in comparable units. Specify a feasible baseline in each setting that holds the conduct of continuing actors fixed across settings. Document the plans of any other actors. For each comparison vary only the focal actor’s action relative to that baseline. Write $\mathcal R^-_{j,\theta}(b)$ for adverse reach with the setting made explicit. For an integer $1\leq r\leq |I|$, define
 
-$$
+```math
 \mathcal D_\theta(b,r)
 =\left|\left\{j\in J:\mathcal R^-_{j,\theta}(b)\geq r\right\}\right|.
-$$
+```
 
 This counts the actors who could each move at least $r$ people below their thresholds at budget $b$. In the record example, let the staff consist of one administrator and 99 editors. Each record is initially accurate. Within the budget, only the administrator can introduce an error into all thousand records at once. Each editor can affect just one. After the change, all 100 staff members can each alter the entire set in a single operation.
 
@@ -589,13 +589,13 @@ We distinguish **voice**, the opportunity to raise a claim, from **influence**, 
 
 #### A model of costly accommodation
 
-Consider a new publication decision. The guaranteed payment for earlier work is due in every outcome. In this section $V>0$ denotes the incremental value of releasing the new edition with the translator’s help. Including the notice costs $c\geq0$ and has direct value $a\geq0$ to the publisher, perhaps because of professional norms or concern for the translator. Without help the publisher can produce an equivalent edition at an extra cost $d_z$. The original cost $d_0$ and the improved cost $d_1$ satisfy $0\leq d_1<d_0\leq V$. Cancellation yields zero incremental payoff.
+Consider a new publication decision. The guaranteed payment for earlier work is due in every outcome. In this section $`V>0`$ denotes the incremental value of releasing the new edition with the translator’s help. Including the notice costs $c\geq0$ and has direct value $a\geq0$ to the publisher, perhaps because of professional norms or concern for the translator. Without help the publisher can produce an equivalent edition at an extra cost $d_z$. The original cost $d_0$ and the improved cost $d_1$ satisfy $`0\leq d_1<d_0\leq V`$. Cancellation yields zero incremental payoff.
 
 The publisher can still request the translator’s voluntary assistance with a final check, independently of the old contract. The translator agrees to help and to permit release if the notice is included. If it is omitted, let $W$ be the event that help is withheld. Let $B$ be the event that the translator would block unmarked release if given that authority. Denote the publisher’s beliefs by
 
-$$
+```math
 q=\Pr(W),\qquad v=\Pr(B),\qquad \ell=\Pr(W\cap B).
-$$
+```
 
 Let $r=1$ give the translator a discretionary veto over either production route, and $r=0$ confer no veto. In the benchmark there is **one publication window**. The publisher locks the notice decision before learning the translator’s response. A veto closes the window before any fallback cost is incurred. A later release has no value within the period under study. When no veto is exercised, a refusal to help triggers the fallback under either rule.
 
@@ -603,12 +603,12 @@ Assume risk neutrality and hold beliefs and $a$ fixed across conditions. Section
 
 **Proposition 4 (withdrawal and authority).** The largest cost at which the publisher weakly prefers inclusion, relative to omission, is
 
-$$
+```math
 \begin{aligned}
 c^*_{z0}&=a+q d_z,\\
 c^*_{z1}&=a+vV+(q-\ell)d_z.
 \end{aligned}
-$$
+```
 
 **Proof.** Inclusion yields $V-c+a$. Without a veto, omission yields $V-q d_z$ in expectation. With a veto the publisher loses $V$ when release is blocked, and pays for a substitute only when help is withheld without a block. That second event has probability $q-\ell$. The expected return to omission is therefore $(1-v)V-(q-\ell)d_z$. Comparing each return with $V-c+a$ gives the two thresholds. Both omission returns are nonnegative, so an option to cancel at the outset leaves the thresholds unchanged.
 
@@ -651,13 +651,13 @@ Two publishers each want a minimum number of readers. Suppose ordinary distribut
 
 Let $G_i$ be the histories in which publisher $i$ reaches its readership minimum and $H_i$ those in which it secures the position. Under these assumptions,
 
-$$
+```math
 \begin{aligned}
 F_\theta\cap G_1\cap G_2 &\ne\varnothing,\\
 F_\theta\cap H_i &\ne\varnothing \quad (i=1,2),\\
 F_\theta\cap H_1\cap H_2 &=\varnothing.
 \end{aligned}
-$$
+```
 
 The technology, distribution rules and readership goals are the same in all three tests. The conflict appears when each publisher treats a particular route to its audience as indispensable. A system rewarded solely for placement can pursue that route even after the readership minimum has been met.
 
@@ -665,12 +665,12 @@ This distinction suggests a test. In a simulation, assign independent pairs of p
 
 #### A contest with a fixed prize
 
-Now suppose the organizations reward placement. Allow continuous effort and a random allocation of the position. A single placement is worth $V>0$ to either organization. Each chooses effort $e_i\geq 0$ at unit cost $c>0$. With positive total effort, the probability of winning equals the organization’s share of effort. If neither expends effort, each wins with probability one half. Under risk neutrality, the ratio form of a contest success function [17] gives expected net payoff
+Now suppose the organizations reward placement. Allow continuous effort and a random allocation of the position. A single placement is worth $`V>0`$ to either organization. Each chooses effort $e_i\geq 0$ at unit cost $`c>0`$. With positive total effort, the probability of winning equals the organization’s share of effort. If neither expends effort, each wins with probability one half. Under risk neutrality, the ratio form of a contest success function [17] gives expected net payoff
 
-$$
+```math
 u_i(e_i,e_j)=V\frac{e_i}{e_i+e_j}-ce_i
 \qquad (e_i+e_j>0).
-$$
+```
 
 At the symmetric interior equilibrium, $e_i=e_j=V/(4c)$, as shown in Appendix B. Holding the prize and allocation rule fixed, halving the unit cost doubles each party’s effort. Spending per party remains $V/4$, and each still wins with probability one half.
 
@@ -693,9 +693,9 @@ Suppose two communities rely on a shared communications service for emergency no
 
 Let each community choose to continue or suspend service, and give each a continuity score of 1 if both continue and 0 otherwise. For either community $i$,
 
-$$
+```math
 C_i=1,\qquad S_i=0.
-$$
+```
 
 The history in which both continue establishes compatibility under Definition 1. Under the earlier rule, either community could have ensured continuity simply by declining to suspend. Now, whatever one community chooses, the other can interrupt service. Both guarantees fall from 1 to 0 even though a day of uninterrupted service remains possible.
 
@@ -716,16 +716,16 @@ In a race to release a product, the obstacle can lie in incentives. Consider two
 
 Mutual review is feasible and both organizations rank it above mutual rushing. Nevertheless, if $p$ is the probability assigned to the other organization reviewing, the expected payoffs are
 
-$$
+```math
 U_{\mathrm{review}}(p)=4p,\qquad
 U_{\mathrm{rush}}(p)=1+4p.
-$$
+```
 
 The gain from rushing is 1 for every $p$, so both rush in the unique equilibrium. Even certainty that the competitor will review leaves this incentive intact. Here the parties could meet both review targets together, yet each has a reason to depart from that outcome.
 
 #### Changing the payoff difference
 
-Suppose an enforceable rule imposes a cost $f$ in payoff units on a detected violation, with detection probability $q$ and no false positives. Under risk neutrality, with no other changes, the gain from rushing becomes $1-qf$. Review strictly dominates when $qf>1$. At equality both actions are best responses to every choice of the other party, so compliance is possible without being uniquely predicted.
+Suppose an enforceable rule imposes a cost $f$ in payoff units on a detected violation, with detection probability $q$ and no false positives. Under risk neutrality, with no other changes, the gain from rushing becomes $1-qf$. Review strictly dominates when $`qf>1`$. At equality both actions are best responses to every choice of the other party, so compliance is possible without being uniquely predicted.
 
 For a mutual review target, assign a score of 1 when both review and 0 otherwise. At $qf=1$ mutual review is one equilibrium. Above 1 it is the only equilibrium, yet each organization’s guarantee for that target remains zero as long as the other can still rush. An enforceable requirement that makes release without review impossible would change the available actions themselves.
 
@@ -763,7 +763,7 @@ Use a paid, private publishing simulation with fictional material. Participants 
 
 Before assignment to conditions, contributors specify binding contingent choices for the exercise. Define the eligible pool in advance as contributors who request the notice and agree to assist and permit release if it is included. Separately elicit whether they would withhold assistance if it were omitted and whether they would block an unmarked release if empowered to do so. The two decisions can be correlated. The recorded choice about assistance applies under either rule whenever no veto is exercised. Make participation voluntary and explain all contingencies in advance.
 
-Pair eligible contributors and publishers at random. Independently randomize the cost of the fallback ($d_0>0$ or $d_1=0$) and the enforceability of the contributor’s veto. Hold the request, publication value, fee, quality and audience constant. Show publishers the joint frequencies of the recorded choices in the eligible pool while keeping their own match’s choices private. In the main experiment the initial decision is locked. If the contributor blocks release, the round ends with no incremental publication return and no second submission.
+Pair eligible contributors and publishers at random. Independently randomize the cost of the fallback ($`d_0>0`$ or $d_1=0$) and the enforceability of the contributor’s veto. Hold the request, publication value, fee, quality and audience constant. Show publishers the joint frequencies of the recorded choices in the eligible pool while keeping their own match’s choices private. In the main experiment the initial decision is locked. If the contributor blocks release, the round ends with no incremental publication return and no second submission.
 
 | Production alternative | No independent veto | Discretionary veto |
 | --- | --- | --- |
@@ -776,19 +776,19 @@ Before any refusal or veto, elicit the maximum cost each publisher would accept 
 
 Let $\bar c_{zr}$ be the population mean of the underlying cost threshold for initial inclusion under fallback assignment $z$ and veto assignment $r$. To test how far a veto cushions the effect of a cheaper alternative, compare the fall in that threshold without the veto with the fall under the veto,
 
-$$
+```math
 \Gamma=(\bar c_{00}-\bar c_{10})-(\bar c_{01}-\bar c_{11}).
-$$
+```
 
 For the thresholds in Section 10, the interaction is $\Gamma=(25-5)-(47-35)=8$. To see what the comparison removes, allow the direct value of honoring the request to vary across conditions. Write $a_{zr}$ for a given publisher’s valuation under each assignment. With common fallback costs, the locked decision and otherwise stable beliefs and publication value, Proposition 4 gives
 
-$$
+```math
 \begin{aligned}
 \Gamma
 &=\mathbb E[\ell](d_0-d_1)\\
 &\quad+\mathbb E[a_{00}-a_{10}-a_{01}+a_{11}].
 \end{aligned}
-$$
+```
 
 A publisher might attach extra value to the notice whenever the contributor has a right to object. If the increase is the same under both production alternatives, it drops out of the comparison. More generally, whenever $a_{zr}=\alpha+\lambda z+\eta r$, the second line vanishes, even if the coefficients differ across publishers in the same study population. For example, if a right adds 2 to both veto thresholds, the difference $49-37$ is still 12. For the overlap formula to hold, the interaction in direct value need only average to zero under the other assumptions.
 
@@ -812,22 +812,22 @@ A publisher may have sound reasons for refusing a misleading notice. Another tre
 
 A person who no longer needs a colleague to produce a work may still want to share it with that colleague. This is a different reason to preserve the conditions for voluntary association. It matters even in a society that has resolved the problem of material access.
 
-A studio incurs a fixed cost $F>0$ and earns a contribution $m>0$ per sale after variable costs. With one sale per buyer and certain sales, the break-even audience is $\lceil F/m\rceil$. Suppose initially that $F>m$. Other buyers with similar tastes can make a product available to someone who could never finance it alone [13]. Suppose a new tool makes it possible for one buyer to finance a comparable game. The production problem has changed. What happens to the evening the two friends hoped to spend together?
+A studio incurs a fixed cost $`F>0`$ and earns a contribution $`m>0`$ per sale after variable costs. With one sale per buyer and certain sales, the break-even audience is $\lceil F/m\rceil$. Suppose initially that $`F>m`$. Other buyers with similar tastes can make a product available to someone who could never finance it alone [13]. Suppose a new tool makes it possible for one buyer to finance a comparable game. The production problem has changed. What happens to the evening the two friends hoped to spend together?
 
 Other buyers were **instrumentally** necessary to finance production under the original cost structure. A particular friend is **constitutively** necessary if the aim is to discuss the ending with that friend. The friend’s participation forms part of the criterion of success. A simulated conversation might satisfy the aim of hearing a different interpretation. Whether it does so has no bearing on whether the friend took part. This application of relational goods [6] connects the cost of private production to the value of shared cultural experience [14].
 
 #### A coordination game
 
-The financing condition alone implies no change in behavior. Assume now that the new tool improves the payoff from playing privately. Each friend chooses simultaneously between entering a common game and playing privately. An entrant receives $H$ if both enter and $L$ if the other stays private. Private play yields $s$ regardless of the other’s choice. Assume $L<s<H$ and expected utility. If a player assigns probability $p$ to the friend entering, the difference in expected payoff between entry and private play is
+The financing condition alone implies no change in behavior. Assume now that the new tool improves the payoff from playing privately. Each friend chooses simultaneously between entering a common game and playing privately. An entrant receives $H$ if both enter and $L$ if the other stays private. Private play yields $s$ regardless of the other’s choice. Assume $`L<s<H`$ and expected utility. If a player assigns probability $p$ to the friend entering, the difference in expected payoff between entry and private play is
 
-$$
+```math
 \Delta U(p)=L+p(H-L)-s,\qquad
 p^*=\frac{s-L}{H-L}.
-$$
+```
 
-Entry is strictly preferred for $p>p^*$, private play for $p<p^*$, with indifference at equality. Holding $H$ and $L$ fixed, the threshold rises by $\Delta s/(H-L)$ when the private payoff rises by $\Delta s$.
+Entry is strictly preferred for $`p>p^*`$, private play for $`p<p^*`$, with indifference at equality. Holding $H$ and $L$ fixed, the threshold rises by $\Delta s/(H-L)$ when the private payoff rises by $\Delta s$.
 
-| Private payoff $s$ | Entering alone $L$ | Entering together $H$ | Threshold $p^*$ | Choice at $p=1/2$ |
+| Private payoff $s$ | Entering alone $L$ | Entering together $H$ | Threshold $`p^*`$ | Choice at $p=1/2$ |
 | --- | --- | --- | --- | --- |
 | 2 | 1 | 4 | $1/3$ | Enter |
 | 3 | 1 | 4 | $2/3$ | Play privately |
@@ -856,17 +856,17 @@ The table compares two values of an existing option. To represent a pure menu ex
 
 #### An experiment that changes only the friend’s alternative
 
-The numerical example above varies both players’ private payoffs. If both stop entering, a direct preference for their improved games could explain the result. A more discriminating test holds A’s alternatives fixed and varies only B’s. Provided A’s payoffs $H_A$, $L_A$ and $s_A$ are unchanged, so is the threshold $p_A^*=(s_A-L_A)/(H_A-L_A)$. Learning about B’s upgrade may still change A’s belief about B’s participation.
+The numerical example above varies both players’ private payoffs. If both stop entering, a direct preference for their improved games could explain the result. A more discriminating test holds A’s alternatives fixed and varies only B’s. Provided A’s payoffs $H_A$, $L_A$ and $s_A$ are unchanged, so is the threshold $`p_A^*=(s_A-L_A)/(H_A-L_A)`$. Learning about B’s upgrade may still change A’s belief about B’s participation.
 
 ##### Design and estimand
 
-Recruit pairs for a single simultaneous decision. Randomly assign roles A and B within each pair. Independently randomize B’s private upgrade $z\in\{0,1\}$ and disclosure to A $r\in\{0,1\}$, with equal probabilities. A knows the assignment probabilities. With disclosure, A learns B’s actual option. Under concealment, A receives no signal of the assignment. B knows the design and the option received, but cannot observe whether A was informed. Neither participant can send a message before choosing.
+Recruit pairs for a single simultaneous decision. Randomly assign roles A and B within each pair. Independently randomize B’s private upgrade $`z\in\{0,1\}`$ and disclosure to A $`r\in\{0,1\}`$, with equal probabilities. A knows the assignment probabilities. With disclosure, A learns B’s actual option. Under concealment, A receives no signal of the assignment. B knows the design and the option received, but cannot observe whether A was informed. Neither participant can send a message before choosing.
 
 Let $Y_A$ indicate A’s entry and let $\mu_{zr}$ be its population mean under assignment $(z,r)$. The primary estimand is the difference in the effect of B’s upgrade between disclosed and concealed assignments,
 
-$$
+```math
 \delta=(\mu_{11}-\mu_{01})-(\mu_{10}-\mu_{00}).
-$$
+```
 
 Assuming no spillovers across pairs and complete observation of choices, estimate each mean by its randomized cell average and report the interaction with an uncertainty interval. Using A’s entry as the outcome prevents a mechanical decline in completed matches due solely to B’s departure. Under successful concealment and no other path from assignment to A’s choice, $\mu_{10}=\mu_{00}$. This restriction supplies a diagnostic for the design.
 
@@ -874,9 +874,9 @@ Assuming no spillovers across pairs and complete observation of choices, estimat
 
 Let $p_A(z,r)$ be A’s belief about B’s entry under each information condition. Suppose A follows the expected-payoff rule in Section 14 and disclosure affects A only through this belief. Assume no exact ties and suppose that, for every participant in role A, learning of an upgrade weakly lowers the perceived probability of entry relative to learning of a standard option. Under the concealment restriction,
 
-$$
+```math
 \delta=-\Pr\!\left(p_A(1,1)<p_A^*<p_A(0,1)\right).
-$$
+```
 
 Indeed, with disclosure the entry indicator falls by one precisely for people whose beliefs cross the threshold downward. All others make the same choice. The prediction is strictly negative only if a positive fraction cross. The experiment identifies the average interaction through randomization. Interpreting $-\delta$ as the fraction who switch requires the additional behavioral assumptions above.
 
@@ -902,20 +902,20 @@ A student uses an assistant to finish a difficult proof. Producing a correct sub
 
 Let $k_t$ denote unaided skill, $e_t$ the amount of practice, $m_t$ the mode of assistance and $y_t$ current output. A possible transition with depreciation rate $0\leq\rho\leq1$ is
 
-$$
+```math
 y_t=Y(k_t,e_t,m_t),\qquad
 k_{t+1}=(1-\rho)k_t+L(e_t,m_t).
-$$
+```
 
 Consider two modes, 0 and 1, with the same initial skill and depreciation. Write $e^{(0)}$ and $e^{(1)}$ for the practice chosen under the respective modes during the same period. The difference in next-period skill can be written as
 
-$$
+```math
 \begin{aligned}
 \Delta k_{t+1} &= L(e^{(1)},1)-L(e^{(0)},0)\\
 &=\big[L(e^{(1)},1)-L(e^{(0)},1)\big]\\
 &\quad+\big[L(e^{(0)},1)-L(e^{(0)},0)\big].
 \end{aligned}
-$$
+```
 
 The first bracket measures the effect of changing practice under the new mode. The second measures the effect of changing modes at the original level of practice. A student might attempt fewer problems with an assistant even as each attempt becomes more instructive.
 
@@ -923,17 +923,17 @@ The first bracket measures the effect of changing practice under the new mode. T
 
 Reversing the order of comparison leaves the total skill change intact. It assigns the change in practice the value $L(e^{(1)},0)-L(e^{(0)},0)$, evaluated under the original mode. The difference between the two amounts attributed to practice is
 
-$$
+```math
 \begin{aligned}
 \mathcal I
 &=\big[L(e^{(1)},1)-L(e^{(0)},1)\big]\\
 &\quad-\big[L(e^{(1)},0)-L(e^{(0)},0)\big].
 \end{aligned}
-$$
+```
 
 The change in the contribution attributed to the mode exactly offsets this difference. This interaction is zero if learning is additive in effort and mode. When it is nonzero, the attribution depends on which comparison we make first.
 
-To interpret the sign, compare the **same increase** in practice from $e_L$ to $e_H>e_L$ under both modes. If that increase produces more learning in mode 1, assistance in mode 1 complements practice relative to mode 0 over this interval. If it produces less, the return to practice is lower. In the displayed expression the student may actually have reduced practice, in which case the direction of the effort comparison is reversed.
+To interpret the sign, compare the **same increase** in practice from $e_L$ to $`e_H>e_L`$ under both modes. If that increase produces more learning in mode 1, assistance in mode 1 complements practice relative to mode 0 over this interval. If it produces less, the return to practice is lower. In the displayed expression the student may actually have reduced practice, in which case the direction of the effort comparison is reversed.
 
 For example, suppose that under the original mode, two and four practice problems yield learning gains of 2 and 4 units. Under the new mode the same amounts yield 3 and 7 units. A student who moves from four problems in the old mode to two in the new one loses one unit of learning overall. In the new mode, doing two fewer problems costs 4 units, while switching modes at the original practice level adds 3, giving $-4+3=-1$. In the old mode, the reduction costs 2 units and switching at the lower practice level adds 1, giving $-2+1=-1$. The extra practice would have taught more with the new tool, yet the student did less of it.
 
@@ -1055,33 +1055,33 @@ The publisher has lost a commercial reason to answer the letter. Has the transla
 
 Let $A_J=\prod_{j\in J}A_j$ and let $A_{-J}$ be the corresponding product for outsiders, with the empty product containing one empty profile. A coalition $J$ can ensure a goal set $G$ if it can implement a joint plan satisfying [8]
 
-$$
+```math
 \exists\,a_J\in A_J\quad\forall\,a_{-J}\in A_{-J}
 \qquad f_\theta(a_J,a_{-J})\in G.
-$$
+```
 
 Reversing the quantifiers allows the coalition to tailor its plan to each outside choice. A commuter can catch either of two departing buses if told which stop to use. No plan that commits the commuter to a single stop works for both departures. If a signal arrives in time, include it in a contingent plan and specify its reliability.
 
 For a score threshold $t$ in Section 7, the failure of a guarantee and the existence of a single blocking action can be written side by side.
 
-$$
+```math
 \begin{aligned}
 S_i<t &\iff \forall\,a_i\ \exists\,a_j\quad g_i(a_i,a_j)<t,\\
 M_i<t &\iff \exists\,a_j\ \forall\,a_i\quad g_i(a_i,a_j)<t.
 \end{aligned}
-$$
+```
 
-With two meeting places, let rows and columns be the two locations and give each person the score matrix $\begin{pmatrix}1&0\\0&1\end{pmatrix}$. For $t=1$ the first statement holds and the second fails. For the expanded creator game at $t=2$ both hold. Boost is the witness for the second statement.
+With two meeting places, let rows and columns be the two locations and give each person the score matrix $`\begin{pmatrix}1&0\\0&1\end{pmatrix}`$. For $t=1$ the first statement holds and the second fails. For the expanded creator game at $t=2$ both hold. Boost is the witness for the second statement.
 
 ### Withdrawal by a group
 
 For $J\subseteq N$ excluding $i$, fix compatible withdrawal plans $w_J$. The best score remaining for $i$, allowing favorable choices by everyone outside $J$, is
 
-$$
+```math
 R_i(J)=\max_{a_{-J}\in A_{-J}}g_i(a_{-J},w_J).
-$$
+```
 
-Here the arguments identify the plans of the named groups. Define $C_i=R_i(\varnothing)$. A group is decisive for a target if $R_i(J)<t\leq C_i$. It is minimal if no proper subset is decisive. The favorable choices of the remaining parties need not be individually rational.
+Here the arguments identify the plans of the named groups. Define $C_i=R_i(\varnothing)$. A group is decisive for a target if $`R_i(J)<t\leq C_i`$. It is minimal if no proper subset is decisive. The favorable choices of the remaining parties need not be individually rational.
 
 For example, suppose the task succeeds exactly when a common service is functioning and at least one of two providers supplies access. With the service functioning, the provider pair is a minimal decisive group. If the service operator is a separate actor capable of withdrawing service, that operator alone is another minimal decisive group. An accidental service failure instead changes the state of the system. Identical observed outages can therefore call for different interventions.
 
@@ -1089,10 +1089,10 @@ For example, suppose the task succeeds exactly when a common service is function
 
 If profiles induce probability laws over histories, one possible extension requires a common plan that meets the goal with probability at least $1-\varepsilon$ against every modeled outside response,
 
-$$
+```math
 \exists\,a_J\quad
 \inf_{a_{-J}}\Pr_\theta(h\in G\mid a_J,a_{-J})\geq 1-\varepsilon.
-$$
+```
 
 Specify the source of randomness and justify the tolerance $\varepsilon\in[0,1]$. For multiple goals use the probability of their intersection. High probabilities for each event separately need not imply the same bound for their conjunction. Failure magnitude and distribution also matter.
 
@@ -1102,13 +1102,13 @@ A guarantee in expectation differs from a guarantee in every realization. In the
 
 ### Bargaining
 
-For positive surplus in Section 5, maximize $(w-d_W)^\beta(V-w-d_F)^{1-\beta}$ on $d_W<w<V-d_F$. Taking logs preserves the maximizer. The first-order condition is
+For positive surplus in Section 5, maximize $(w-d_W)^\beta(V-w-d_F)^{1-\beta}$ on $`d_W<w<V-d_F`$. Taking logs preserves the maximizer. The first-order condition is
 
-$$
+```math
 \frac{\beta}{w-d_W}=\frac{1-\beta}{V-w-d_F}.
-$$
+```
 
-The log objective has negative second derivative throughout the interval and tends to negative infinity at either endpoint. Solving gives the payment in Section 5. With $V=130$, $d_F=70$ and $\beta=1/2$, payment is $30+d_W/2$. It exceeds the benchmark of 50 in the joint productivity example exactly when $d_W>40$, while positive surplus requires $d_W<60$. At zero surplus the only individually rational division gives both parties their disagreement payoffs.
+The log objective has negative second derivative throughout the interval and tends to negative infinity at either endpoint. Solving gives the payment in Section 5. With $V=130$, $d_F=70$ and $\beta=1/2$, payment is $30+d_W/2$. It exceeds the benchmark of 50 in the joint productivity example exactly when $`d_W>40`$, while positive surplus requires $`d_W<60`$. At zero surplus the only individually rational division gives both parties their disagreement payoffs.
 
 ### A bargaining test that includes the end of trade
 
@@ -1128,29 +1128,29 @@ At a joint target of 2 per creator both old pure equilibria qualify. At 3 only m
 
 In the version of the model that permits correction, let $P=V-c+a$ be the value of including the notice immediately. If the publisher initially omits it, a veto permits a choice between cancellation and a corrected release. Without a veto being exercised, the publisher proceeds with the original decision and pays the fallback cost only for a refusal of help. The value of waiting under the veto rule is
 
-$$
+```math
 (1-v)V-(q-\ell)d_z+v\max\{P,0\}.
-$$
+```
 
-When $P<0$, waiting yields at least as much as immediate cancellation and strictly more than immediate inclusion. For $P\geq0$, compare $P$ with the expression above. If $v<1$, immediate inclusion is weakly preferred exactly when
+When $`P<0`$, waiting yields at least as much as immediate cancellation and strictly more than immediate inclusion. For $P\geq0$, compare $P$ with the expression above. If $`v<1`$, immediate inclusion is weakly preferred exactly when
 
-$$
+```math
 c\leq a+\frac{q-\ell}{1-v}d_z
 =a+\Pr(W\mid B^c)d_z.
-$$
+```
 
-The fraction is the probability of a refusal among those who would let an unmarked release proceed. It lies between zero and one, so the cutoff is at most $a+V$. If $v=1$, waiting yields $\max\{P,0\}$. Immediate inclusion and waiting then tie whenever $P\geq0$.
+The fraction is the probability of a refusal among those who would let an unmarked release proceed. It lies between zero and one, so the cutoff is at most $a+V$. If $v=1$, waiting yields $`\max\{P,0\}`$. Immediate inclusion and waiting then tie whenever $P\geq0$.
 
 For the numerical example, the two veto thresholds with correction are $5+40(0.3/0.7)\approx22.14$ and $5$. The no-veto thresholds remain 25 and 5. The corresponding interaction is $20-40(0.3/0.7)\approx2.86$, compared with 8 for the locked decision. The sole change is whether the publisher may correct the omission after a veto.
 
 ### Contest effort
 
-With $e_j>0$, the first and second derivatives of expected payoff with respect to own effort are
+With $`e_j>0`$, the first and second derivatives of expected payoff with respect to own effort are
 
-$$
+```math
 \frac{\partial u_i}{\partial e_i}=\frac{Ve_j}{(e_i+e_j)^2}-c,\qquad
 \frac{\partial^2 u_i}{\partial e_i^2}=-\frac{2Ve_j}{(e_i+e_j)^3}<0.
-$$
+```
 
 At equal positive efforts the first-order condition becomes $V/(4e)=c$. Strict concavity verifies that $e=V/(4c)$ is a best response to itself. Each party spends $V/4$. If each unit of effort imposes a constant external cost $d$ excluded from private payoffs, joint external cost at this equilibrium is $dV/(2c)$.
 
@@ -1180,17 +1180,17 @@ The measure in Section 8 holds the affected party’s plan fixed. The guarantee 
 
 In the two-player case $a_{-j}$ reduces to $a_i$. Let $r_i(a_i)=g_i(a_i,w_j)$ and use the same affordable menu $B_j(b)$ in both the guarantee $S_i(b)$ and the leverage measure. The withdrawal value $R_i$ is the maximum of $r_i$. For each plan of $i$,
 
-$$
+```math
 \min_{a_j\in B_j(b)}g_i(a_i,a_j)
 =r_i(a_i)-L^-_{j\to i}(a_i,b).
-$$
+```
 
 Maximize over $a_i$ and subtract from $R_i$ to obtain
 
-$$
+```math
 X_i(b)=R_i-S_i(b)=
 \min_{a_i}\left[R_i-r_i(a_i)+L^-_{j\to i}(a_i,b)\right].
-$$
+```
 
 The difference $R_i-r_i(a_i)$ is the score forgone on withdrawal by adopting that plan. The leverage term is the remaining reduction possible under the plan. The best guarantee minimizes their sum. In the finite model $X_i(b)=0$ precisely when some plan attaining $R_i$ admits no reduction. Other plans may remain vulnerable.
 

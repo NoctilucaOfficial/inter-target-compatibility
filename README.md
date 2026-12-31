@@ -6,15 +6,15 @@
 
 > **研究状态说明**
 >
-> 本项目是一项持续进行中的研究，目前公开的工作论文供学术讨论与批评。作者在研究讨论、论文起草及翻译过程中使用了人工智能工具。
+> 本项目是一项持续进行中的研究，当前工作论文供学术讨论与批评。作者在研究讨论、论文起草及翻译过程中使用了人工智能工具，并已对当前版本进行了一轮人工复核。
 >
-> 当前版本尚未完成全面的人工核查，尤其是部分数学推导、数值示例、文献引用及中英文版本的一致性。后续版本将根据进一步的审查与研究结果进行修订。欢迎读者提出批评与指正。
+> 后续版本将根据进一步的审查与研究结果进行修订。欢迎读者提出批评与指正。
 
 > **Research status**
 >
-> This project is an ongoing research effort. The current working paper is shared for scholarly discussion and criticism. The author has used AI tools in research discussions, drafting, and translation.
+> This project is an ongoing research effort. The current working paper is shared for scholarly discussion and criticism. The author has used AI tools in research discussions, drafting, and translation, and has completed a round of manual review of the current version.
 >
-> A comprehensive human review of the current version has yet to be completed, particularly with respect to mathematical derivations, numerical examples, citations, and consistency between the English and Chinese versions. Subsequent versions will incorporate findings from further review and research. Critical comments and corrections are welcome.
+> Subsequent versions will incorporate findings from further review and research. Critical comments and corrections are welcome.
 
 ## 研究动机
 
