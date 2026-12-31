@@ -274,7 +274,7 @@ m_1 &= V-d_W-\frac{t-d_W}{\beta},\\
 m_2 &= V-t,\\
 m_3 &= V-d_W.
 \end{aligned}
-\qquad m_1<m_2<m_3.
+\qquad m_1 \lt m_2 \lt m_3.
 ```
 
 1. For $`m>m_1`$, the translator’s income falls below $t$ under the stipulated bargaining rule.
@@ -875,7 +875,7 @@ Assuming no spillovers across pairs and complete observation of choices, estimat
 Let $p_A(z,r)$ be A’s belief about B’s entry under each information condition. Suppose A follows the expected-payoff rule in Section 14 and disclosure affects A only through this belief. Assume no exact ties and suppose that, for every participant in role A, learning of an upgrade weakly lowers the perceived probability of entry relative to learning of a standard option. Under the concealment restriction,
 
 ```math
-\delta=-\Pr\!\left(p_A(1,1)<p_A^*<p_A(0,1)\right).
+\delta=-\Pr\!\left(p_A(1,1) \lt p_A^* \lt p_A(0,1)\right).
 ```
 
 Indeed, with disclosure the entry indicator falls by one precisely for people whose beliefs cross the threshold downward. All others make the same choice. The prediction is strictly negative only if a positive fraction cross. The experiment identifies the average interaction through randomization. Interpreting $-\delta$ as the fraction who switch requires the additional behavioral assumptions above.
@@ -1066,8 +1066,8 @@ For a score threshold $t$ in Section 7, the failure of a guarantee and the exist
 
 ```math
 \begin{aligned}
-S_i<t &\iff \forall\,a_i\ \exists\,a_j\quad g_i(a_i,a_j)<t,\\
-M_i<t &\iff \exists\,a_j\ \forall\,a_i\quad g_i(a_i,a_j)<t.
+S_i \lt t &\iff \forall\,a_i\ \exists\,a_j\quad g_i(a_i,a_j) \lt t,\\
+M_i \lt t &\iff \exists\,a_j\ \forall\,a_i\quad g_i(a_i,a_j) \lt t.
 \end{aligned}
 ```
 

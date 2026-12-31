@@ -274,7 +274,7 @@ m_1 &= V-d_W-\frac{t-d_W}{\beta},\\
 m_2 &= V-t,\\
 m_3 &= V-d_W.
 \end{aligned}
-\qquad m_1<m_2<m_3.
+\qquad m_1 \lt m_2 \lt m_3.
 ```
 
 1. 当 $`m>m_1`$ 时，按照给定的谈判规则，译者的收入会低于 $t$。
@@ -875,7 +875,7 @@ p^*=\frac{s-L}{H-L}.
 用 $p_A(z,r)$ 表示在各信息条件下，A 认为 B 会加入的概率。假定 A 遵循第 14 节的期望收益规则，且信息披露仅通过这一信念影响 A。假定两项选择的期望收益不会恰好相等。再假定对每位扮演 A 的参与者而言，得知 B 获得升级版时对 B 加入概率的估计，都不高于得知 B 获得标准版时的估计。在上述不披露条件所蕴含的等式成立时，有
 
 ```math
-\delta=-\Pr\!\left(p_A(1,1)<p_A^*<p_A(0,1)\right).
+\delta=-\Pr\!\left(p_A(1,1) \lt p_A^* \lt p_A(0,1)\right).
 ```
 
 这是因为在披露分配结果时，加入共同版的指示变量减一的，恰好是那些主观概率从门槛以上降至门槛以下的人。其余人的选择都不变。只有当跨过门槛的人所占比例大于零时，预测值才严格为负。实验通过随机分配识别平均交互效应。若要把 $-\delta$ 解释为改变选择的人所占的比例，还须引入上述额外的行为假设。
@@ -1066,8 +1066,8 @@ k_{t+1}=(1-\rho)k_t+L(e_t,m_t).
 
 ```math
 \begin{aligned}
-S_i<t &\iff \forall\,a_i\ \exists\,a_j\quad g_i(a_i,a_j)<t,\\
-M_i<t &\iff \exists\,a_j\ \forall\,a_i\quad g_i(a_i,a_j)<t.
+S_i \lt t &\iff \forall\,a_i\ \exists\,a_j\quad g_i(a_i,a_j) \lt t,\\
+M_i \lt t &\iff \exists\,a_j\ \forall\,a_i\quad g_i(a_i,a_j) \lt t.
 \end{aligned}
 ```
 
